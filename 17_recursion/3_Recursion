@@ -8,7 +8,7 @@
 #     print(massage)
 #     fun(n-1) 
 
-# fun(3)
+# fun(3)                                                                                                                                 
 
 
 # que=2
@@ -82,27 +82,41 @@
 
 #     return 1 + string_length(text[1:])
 
-
-# # 9. 
-# def count_vowels(text):
-#     if text == "":
+# # Q.9
+# def count_vowels(s: str, idx: int = 0) -> int:
+#     try:
+#         ch = s[idx]
+#     except IndexError:
 #         return 0
 
-#     if text[0] in "aeiou":
-#         return 1 + count_vowels(text[1:])
-
-#     return count_vowels(text[1:])
+#     is_vowel = 1 if ch in "aeiou" else 0
+#     return is_vowel + count_vowels(s, idx + 1)
 
 
-# # 10. 
-# def is_palindrome(word):
-#     def check(left, right):
+# # Example usage
+# print(count_vowels("education"))  # 5
+
+# Q.10
+# def is_palindrome(word: str) -> bool:
+#     def find_last_index(idx: int) -> int:
+#         try:
+#             _ = word[idx]
+#             return find_last_index(idx + 1)
+#         except IndexError:
+#             return idx - 1
+
+#     def check_bounds(left: int, right: int) -> bool:
 #         if left >= right:
 #             return True
-
 #         if word[left] != word[right]:
 #             return False
+#         return check_bounds(left + 1, right - 1)
 
-#         return check(left + 1, right - 1)
+#     last_idx = find_last_index(0)
+#     if last_idx < 0:
+#         return True
+#     return check_bounds(0, last_idx)
 
-#     return check(0, len(word) - 1)
+
+# # Example usage
+# print(is_palindrome("level"))  # True
