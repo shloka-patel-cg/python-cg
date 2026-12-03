@@ -71,3 +71,12 @@ for row in matrix:
 print("Matrix:", matrix)
 print("Sum of all elements:", total)
 
+list14=[[1, 2, 3],
+        [4, 5, 6]]
+
+for i in range(len(list14)):
+    sum = 0
+    for j in range(len(list14[i])):
+        print(list14[i][j])
+        sum += list14[i][j]
+    print("Sum of row", i, ":", sum)
