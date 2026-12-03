@@ -44,13 +44,7 @@ print(type(tuple))
 # tuple[0]=10
 # print(tuple)//type error
 #Q-14
-tuple=("shloka"
-"
-
-
-"
-""
-"",19,"himmatnage")
+tuple=("shloka",19,"himmatnage")
 name,age,city=tuple
 print(name)
 print(age)
