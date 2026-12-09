@@ -48,11 +48,15 @@
 # print(combined)
 
 # que=10
-words=["apple" ,"pear" ,"apple" ,"mango", "pear", "apple"]
-count = {}
-for word in words:
-    if word in count:
-        count[word] += 1
-    else:
-        count[word] = 1
-print(count)
+# words=["apple" ,"pear" ,"apple" ,"mango", "pear", "apple"]
+# count = {}
+# for word in words:
+#     if word in count:
+#         count[word] += 1
+#     else:
+#         count[word] = 1
+# print(count)
+
+# que=12
+# info={'Asha': {'Math': 90, 'Science': 85}, 'Ravi': {'Math': 78, 'Science': 92}}
+# print(info["Ravi"]["Science"])
